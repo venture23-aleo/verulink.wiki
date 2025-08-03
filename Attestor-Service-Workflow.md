@@ -1,30 +1,5 @@
 Welcome to the verulink wiki!
-I'll analyze the attestor service architecture and provide you with detailed flow information. Let me examine the attestor folder structure and components.
 
-Ran tool
-Read file: attestor/compose.yaml
-Ran tool
-Ran tool
-Read file: attestor/chainService/main.go
-Read file: attestor/signingService/main.go
-Read file: attestor/chainService/config.yaml
-Read file: attestor/signingService/config.yaml
-Ran tool
-Read file: attestor/chainService/relay/relays.go
-Ran tool
-Read file: attestor/chainService/chain/types.go
-Ran tool
-Read file: attestor/chainService/relay/collector/collector.go
-Ran tool
-Read file: attestor/chainService/relay/signer/sign.go
-Ran tool
-Read file: attestor/chainService/relay/address_screener/screen.go
-Read file: docs/attestor_architecture_overview.md
-Now let me examine the chain-specific implementations to understand the complete flow:
-
-Ran tool
-Ran tool
-Based on my analysis of the attestor service architecture, here's a comprehensive overview of the **Attestor Service Architecture and Data Flow**:
 
 ## 🏗️ **Attestor Service Architecture Overview**
 
